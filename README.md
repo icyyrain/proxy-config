@@ -23,6 +23,7 @@ https://raw.githubusercontent.com/icyyrain/proxy-config/main/subconverter.ini
 - `🎬 小宝影院`：网站及常见 `dytt-` 视频源域名默认使用香港节点，避免自建美国线路到片源速度过低。
 - `🎮 PS5节点`：供自定义 PS5 规则使用，默认跟随节点选择，也可在自建、自建备用、香港、日本、美国节点与直连之间独立选择。
 - `📥 BT 下载`：供路由器自定规则使用，与 PS5 节点使用相同的策略组选项，默认跟随节点选择。
+- `📦 网盘下载` 默认跟随 `🚀 节点选择`，也可单独选自建节点、地区组、手动节点或直连。目前只覆盖 MEGA 的 `mega.nz`、`mega.co.nz` 及其子域名，包括网页、API 和文件传输。
 - 20 个业务与媒体分组可直接选择 `🏠 自建节点`、`🏠 自建备用` 或 `🏡 自建住宅IP`，无需改变全局节点选择。住宅组选项紧跟“手动切换”；原本没有该选项的哔哩哔哩、网易音乐组放在末尾。
 - Pixiv 相关域名在通用代理与媒体规则之前匹配，避免被后续规则抢先处理。
 - `💬 Ai平台`：Copilot 专用域名优先于微软通用规则匹配；Grok 网页 `grok.com` 与现有 `x.ai` 规则统一使用 AI 分组；额外覆盖 Meta Muse 的 `muse.ai` 及其子域名，以及 Google Antigravity 的 `cloudcode-pa`、`aicode`、`jetski-webchannel`、`aiplatform` 等 `googleapis.com` 后端域名。
