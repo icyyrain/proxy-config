@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/icyyrain/proxy-config/main/subconverter.ini
 - `📥 BT 下载`：供路由器自定规则使用，与 PS5 节点使用相同的策略组选项，默认跟随节点选择。
 - 20 个业务与媒体分组可直接选择 `🏠 自建节点`、`🏠 自建备用` 或 `🏡 自建住宅IP`，无需改变全局节点选择。住宅组选项紧跟“手动切换”；原本没有该选项的哔哩哔哩、网易音乐组放在末尾。
 - Pixiv 相关域名在通用代理与媒体规则之前匹配，避免被后续规则抢先处理。
-- `💬 Ai平台`：Copilot 专用域名优先于微软通用规则匹配；Grok 网页 `grok.com` 与现有 `x.ai` 规则统一使用 AI 分组；额外覆盖 Meta Muse 的 `muse.ai` 及其子域名。
+- `💬 Ai平台`：Copilot 专用域名优先于微软通用规则匹配；Grok 网页 `grok.com` 与现有 `x.ai` 规则统一使用 AI 分组；额外覆盖 Meta Muse 的 `muse.ai` 及其子域名，以及 Google Antigravity 的 `cloudcode-pa`、`aicode`、`jetski-webchannel`、`aiplatform` 等 `googleapis.com` 后端域名。
 - `🏵️ Claude`：默认跟随 `💬 Ai平台`，也可独立选择自建、住宅、地区组或手动节点；AI 分组不反向引用 Claude，避免循环。需要固定 Claude 出口时，在此组单独选择具体节点，或选择已固定节点的自建组。
 - Claude 的核心、认证、内容分发及补充域名使用专用规则，优先于广告与通用 AI 分流；按 [Net.Coffee 域名清单](https://ip.net.coffee/claude/site.html) 的具体域名整理，`anthropic.com` 等后缀已覆盖其子域名。Sentry、Statsig、Datadog（`datadoghq.com`）、Intercom 等为共享服务，其他网站访问相同域名也会使用 Claude 分组。
 - 具体域名之后追加 `anthropic`、`claude` 关键词，使清单外的新域名仍归入 Claude，而不是被 ACL4SSR AI 规则的同名关键词分到 `💬 Ai平台`；最后以 Anthropic 自有 IP 段 `160.79.104.0/21`、`2607:6bc0::/32`（`no-resolve`）兜底直连 IP 的请求。
